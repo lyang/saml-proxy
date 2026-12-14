@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'puma', '~> 8.0'
+gem 'puma', '~> 8.2'
 gem 'ruby-saml', '~> 1.18'
 gem 'sinatra', '~> 4.2'
 gem 'sinatra-contrib', '~> 4.1'
