@@ -10,7 +10,7 @@ gem 'sinatra-contrib', '~> 4.1'
 group :development do
   gem 'overcommit', '~> 0.76.0'
   gem 'rubocop', '~> 1.93.0'
-  gem 'rubocop-rspec', '~> 3.10'
+  gem 'rubocop-rspec', '~> 3.11'
 end
 
 group :test do
