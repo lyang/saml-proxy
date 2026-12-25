@@ -19,7 +19,7 @@ group :test do
   gem 'rspec', '~> 3.13', group: :test
   gem 'simplecov', '~> 1.3.2'
   gem 'simplecov-cobertura'
-  gem 'webmock', '~> 5.0'
+  gem 'webmock', '~> 6.0'
 end
 
 gem 'pry', '~> 0.16.1', group: %i[development test]
