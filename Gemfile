@@ -17,7 +17,7 @@ group :test do
   gem "rspec_junit_formatter", require: false
   gem 'rack-test', '~> 2.3'
   gem 'rspec', '~> 3.13', group: :test
-  gem 'simplecov', '~> 1.3.2'
+  gem 'simplecov', '~> 1.4.0'
   gem 'simplecov-cobertura'
   gem 'webmock', '~> 5.0'
 end
